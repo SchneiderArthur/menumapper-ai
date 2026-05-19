@@ -1,0 +1,14 @@
+item_name,category,price,quantity,date,restaurant_id
+classic burger,burgers,12.50,23,2024-01-15,RST-42
+veggie burger,burgers,11.00,8,2024-01-15,RST-42
+Caesar salad,salads,9.50,12,2024-01-15,RST-42
+salade nicoise,salads,10.00,5,2024-01-15,RST-42
+Coca cola,drinks,3.00,41,2024-01-15,RST-42
+Water,drinks,2.00,30,2024-01-15,RST-42
+french fries,sides,4.00,35,2024-01-15,RST-42
+Onion Rings,sides,4.50,11,2024-01-15,RST-42
+tiramisu,desserts,6.50,9,2024-01-15,RST-42
+chocolate brownie,desserts,5.50,14,2024-01-15,RST-42
+grilled steak,mains,18.00,7,2024-01-15,RST-42
+roast chicken,mains,14.00,16,2024-01-15,RST-42
+Menu burger + frites,menus,16.50,19,2024-01-15,RST-42

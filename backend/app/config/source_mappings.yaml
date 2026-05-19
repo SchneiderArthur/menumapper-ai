@@ -1,0 +1,20 @@
+lightspeed:
+  item_name: name
+  category: category
+  price: unit_price
+  quantity: null
+  date: null
+
+square:
+  item_name: item_name
+  category: category
+  price: price
+  quantity: quantity
+  date: date
+
+tiller:
+  item_name: Produit
+  category: Famille
+  price: Prix unitaire
+  quantity: Quantité
+  date: Date

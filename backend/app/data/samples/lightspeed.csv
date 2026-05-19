@@ -1,0 +1,13 @@
+name,category,unit_price,sku
+Burger Classic,Burgers,12.5,BRG-001
+Burger Végétarien,Burgers,11.0,BRG-002
+Salade César,Salades,9.5,SAL-001
+Salade Niçoise,Salades,10.0,SAL-002
+Coca-Cola,Boissons,3.0,BRG-BOI-001
+Eau minérale,Boissons,2.0,BOI-002
+Frites maison,Accompagnements,4.0,ACC-001
+Onion rings,Accompagnements,4.5,ACC-002
+Tiramisu,Desserts,6.5,DES-001
+Brownie chocolat,Desserts,5.5,DES-002
+Entrecôte grillée,Viandes,18.0,VIA-001
+Poulet rôti,Viandes,14.0,VIA-002

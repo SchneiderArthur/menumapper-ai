@@ -1,0 +1,19 @@
+# Environnement virtuel
+backend/.venv/
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+.pytest_cache/
+*.egg-info/
+
+# Docs personnels
+docs/
+
+# Données sensibles
+.env
+
+# OS
+.DS_Store
+Thumbs.db

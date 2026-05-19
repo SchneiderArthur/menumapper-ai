@@ -1,0 +1,13 @@
+Produit,Famille,Prix unitaire,Quantité,Date,ID Restaurant
+Burger classique,Burgers,12.50,31,15/01/2024,RST-42
+Burger veggie,Burgers,11.00,6,15/01/2024,RST-42
+Salade caesar,Salades,9.50,10,15/01/2024,RST-42
+Salade niçoise,Salades,10.00,4,15/01/2024,RST-42
+Coca,Boissons,3.00,38,15/01/2024,RST-42
+Eau,Boissons,2.00,22,15/01/2024,RST-42
+Frites,Accompagnements,4.00,29,15/01/2024,RST-42
+Rondelles d'oignon,Accompagnements,4.50,8,15/01/2024,RST-42
+Tiramisu maison,Desserts,6.50,11,15/01/2024,RST-42
+Brownie,Desserts,5.50,9,15/01/2024,RST-42
+Steak grillé,Viandes,18.00,5,15/01/2024,RST-42
+Poulet fermier rôti,Viandes,14.00,13,15/01/2024,RST-42
